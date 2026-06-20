@@ -26,7 +26,7 @@ Focado em Identity & Access Management e Cloud Security
 
 | Repositório | Descrição |
 |---|---|
-| [azure-iam-labs](https://github.com/seu-usuario/azure-iam-labs) | Conditional Access, PIM e Identity Governance com Terraform |
+| [azure-iam-labs](https://github.com/thiago-flaviano/azure-iam-labs) | Conditional Access, PIM e Identity Governance com Terraform |
 
 ---
 
