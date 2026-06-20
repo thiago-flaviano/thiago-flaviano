@@ -1,16 +1,35 @@
-## Hi there 👋
+# Thiago Flaviano
 
-<!--
-**thiago-flaviano/thiago-flaviano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IAM Engineer | Microsoft Entra ID · Azure · AWS  
+São Paulo, Brasil  
+Focado em Identity & Access Management e Cloud Security
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+
+![Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-0078D4?style=flat&logo=microsoft&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=flat&logo=windows&logoColor=white)
+
+---
+
+## Certificações
+
+🏆 Microsoft Certified: Identity and Access Administrator Associate (SC-300) — *em andamento*
+
+---
+
+## Repositórios de Lab
+
+| Repositório | Descrição |
+|---|---|
+| [azure-iam-labs](https://github.com/seu-usuario/azure-iam-labs) | Conditional Access, PIM e Identity Governance com Terraform |
+
+---
+
+## Princípios
+
+Todos os labs seguem os frameworks **Zero Trust** e **CIS Benchmarks**, aplicáveis a qualquer ambiente corporativo.
