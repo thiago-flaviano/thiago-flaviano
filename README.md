@@ -27,6 +27,7 @@ Focado em Identity & Access Management e Cloud Security
 | Repositório | Descrição |
 |---|---|
 | [azure-iam-labs](https://github.com/thiago-flaviano/azure-iam-labs) | Conditional Access, PIM e Identity Governance com Terraform |
+| [intune-app-deployment](https://github.com/thiago-flaviano/intune-app-deployment) | Deploy Win32 via Intune — Least Privilege e Zero Trust |
 
 ---
 
